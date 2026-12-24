@@ -1,6 +1,5 @@
 # Lab 15 Git : Introduction à Kubernetes — Pods, Deployments et Services
 
-Dépôt : `https://github.com/lahsainiyassine/lab15-git`
 
 Définition et validation des manifests Kubernetes (`pod-nginx.yaml`, `deployment-nginx.yaml` avec 3 réplicas et `matchLabels`, `service-nginx.yaml`), commandes `kubectl` de déploiement, mise à l'échelle et auto-réparation.
 
